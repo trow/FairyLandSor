@@ -1,0 +1,411 @@
+BACKUP ~FairyLandSor/backup~ 
+AUTHOR ~q0102030201q~ 
+
+README ~%MOD_FOLDER%/tra/%LANGUAGE%/readme.txt~
+
+VERSION ~v2.03~
+
+AUTO_EVAL_STRINGS
+
+AUTO_TRA ~%MOD_FOLDER%/tra/%s~
+
+
+LANGUAGE  ~Simplified Chinese~	~schinese~  ~FairyLandSor/tra/schinese/gamefls.tra~                         
+
+BEGIN @1
+
+ACTION_IF GAME_IS ~bgee bg2ee eet~ THEN BEGIN
+INCLUDE ~FairyLandSor/lib/fl#add_kit_ee.tpa~
+
+END
+
+//宗派名称(kitlist)
+ADD_KIT ~FairyLandSor~
+
+//宗派可用武器(clasweap.2da)
+~FairyLandSor 1 1 1 1 1 1 1 1~
+
+//宗派武器熟练(weapprof.2da)
+~FairyLandSor 0 1 0 0 1 0 0 1 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 0 0 0 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0~
+                                                                   
+//宗派属性要求(abclasrq.2da)
+~FairyLandSor 10 10 10 10 18 18~
+
+//宗派属性修正(abclsmod.2da)
+~FairyLandSor 0 0 0 0 0 0~
+
+//宗派转职要求1(abdcmindrq.2da)
+~FairyLandSor 10 10 10 10 18 18~
+
+//宗派转职要求2(abdcscrq.2da)
+~FairyLandSor 10 10 10 10 18 18~
+
+//宗派可选阵营(alignmnt.2da)
+~FairyLandSor 1 1 1 1 1 1 1 1 1~
+
+//宗派可转职业(dualclas.2da)
+~FairyLandSor 1 1 1 1 1 1~
+
+//特殊能力2da位置(clabdrd)
+~FairyLandSor\2da\clabfls.2DA~
+
+//适用种族(k_d_h)
+~K_S_H K_S_D K_S_G K_S_E K_S_HE K_S_HL K_S_HO~
+
+//禁用物品及职业类型(kitlist)
+~0x00004000 19~
+
+//高等级能力2DA文件名称(ludrd)
+~fls~
+
+//TOB初始装备//
+~* * * BAG29 * * * * * * * * * * * * * * * *~
+ SAY @1
+ SAY @1
+ SAY @2
+
+ACTION_IF GAME_IS ~bgee bg2ee eet~ THEN BEGIN
+ LAF fl#add_kit_ee STR_VAR kit_name = FairyLandSor END
+END
+
+
+//被动//
+COPY ~FairyLandSor/spells/flsb1.spl~      ~override/flsb1.spl~
+
+COPY ~FairyLandSor/spells/flsb2.spl~      ~override/flsb2.spl~
+
+
+//秘境术士法术//
+
+//1环//
+
+COPY ~FairyLandSor/spells/spwi#1sa.spl~      ~override/spwi#1sa.spl~
+SAY NAME1 @190101
+SAY UNIDENTIFIED_DESC @190102
+ 
+COPY ~FairyLandSor/spells/spwi#1sb.spl~      ~override/spwi#1sb.spl~
+SAY NAME1 @190103
+SAY UNIDENTIFIED_DESC @190104
+
+COPY ~FairyLandSor/spells/spwi#1sc.spl~      ~override/spwi#1sc.spl~
+SAY NAME1 @190105
+SAY UNIDENTIFIED_DESC @190106
+
+COPY ~FairyLandSor/spells/spwi#1sg.spl~      ~override/spwi#1sg.spl~
+SAY NAME1 @190107
+SAY UNIDENTIFIED_DESC @190108
+
+COPY ~FairyLandSor/spells/spwi#1a1.spl~      ~override/spwi#1a1.spl~
+SAY NAME1 @190109
+SAY UNIDENTIFIED_DESC @190110
+
+COPY ~FairyLandSor/spells/spwi#1b1.spl~      ~override/spwi#1b1.spl~
+SAY NAME1 @190111
+SAY UNIDENTIFIED_DESC @190112
+
+COPY ~FairyLandSor/spells/spwi#1b2.spl~      ~override/spwi#1b2.spl~
+SAY NAME1 @190111
+SAY UNIDENTIFIED_DESC @190111
+
+COPY ~FairyLandSor/spells/spwi#1b3.spl~      ~override/spwi#1b3.spl~
+SAY NAME1 @190113
+SAY UNIDENTIFIED_DESC @190113
+
+
+//2环//
+
+COPY ~FairyLandSor/spells/spwi#2sa.spl~      ~override/spwi#2sa.spl~
+SAY NAME1 @190201
+SAY UNIDENTIFIED_DESC @190202
+
+COPY ~FairyLandSor/spells/spwi#2sb.spl~      ~override/spwi#2sb.spl~
+SAY NAME1 @190203
+SAY UNIDENTIFIED_DESC @190204
+
+COPY ~FairyLandSor/spells/spwi#2sg.spl~      ~override/spwi#2sg.spl~
+SAY NAME1 @190205
+SAY UNIDENTIFIED_DESC @190206
+
+COPY ~FairyLandSor/spells/spwi#2a1.spl~      ~override/spwi#2a1.spl~
+SAY NAME1 @190207
+SAY UNIDENTIFIED_DESC @190208
+
+COPY ~FairyLandSor/spells/spwi#2b1.spl~      ~override/spwi#2b1.spl~
+SAY NAME1 @190209
+SAY UNIDENTIFIED_DESC @190210
+
+//3环//
+
+COPY ~FairyLandSor/spells/spwi#3sa.spl~      ~override/spwi#3sa.spl~
+SAY NAME1 @190301
+SAY UNIDENTIFIED_DESC @190302
+
+COPY ~FairyLandSor/spells/spwi#3sb.spl~      ~override/spwi#3sb.spl~
+SAY NAME1 @190303
+SAY UNIDENTIFIED_DESC @190304
+
+COPY ~FairyLandSor/spells/spwi#3a1.spl~      ~override/spwi#3a1.spl~
+SAY NAME1 @190305
+SAY UNIDENTIFIED_DESC @190306
+
+COPY ~FairyLandSor/spells/spwi#3b1.spl~      ~override/spwi#3b1.spl~
+SAY NAME1 @190307
+SAY UNIDENTIFIED_DESC @190308
+
+//4环//
+
+COPY ~FairyLandSor/spells/spwi#4sa.spl~      ~override/spwi#4sa.spl~
+SAY NAME1 @190401
+SAY UNIDENTIFIED_DESC @190402
+
+COPY ~FairyLandSor/spells/spwi#4a1.spl~      ~override/spwi#4a1.spl~
+SAY NAME1 @190403
+SAY UNIDENTIFIED_DESC @190404
+
+COPY ~FairyLandSor/spells/spwi#4a2.spl~      ~override/spwi#4a2.spl~
+
+COPY ~FairyLandSor/spells/spwi#4b1.spl~      ~override/spwi#4b1.spl~
+SAY NAME1 @190405
+SAY UNIDENTIFIED_DESC @190406
+
+
+//5环//
+
+COPY ~FairyLandSor/spells/spwi#5sr.spl~      ~override/spwi#5sr.spl~
+SAY NAME1 @190500
+SAY UNIDENTIFIED_DESC @190500
+
+COPY ~FairyLandSor/spells/spwi#5sa.spl~      ~override/spwi#5sa.spl~
+SAY NAME1 @190501
+SAY UNIDENTIFIED_DESC @190502
+
+COPY ~FairyLandSor/spells/spwi#5sb.spl~      ~override/spwi#5sb.spl~
+SAY NAME1 @190503
+SAY UNIDENTIFIED_DESC @190504
+
+COPY ~FairyLandSor/spells/spwi#5sc.spl~      ~override/spwi#5sc.spl~
+SAY NAME1 @190505
+SAY UNIDENTIFIED_DESC @190506
+
+COPY ~FairyLandSor/spells/spwi#5sd.spl~      ~override/spwi#5sd.spl~
+SAY NAME1 @190507
+SAY UNIDENTIFIED_DESC @190508
+
+COPY ~FairyLandSor/spells/spwi#5a1.spl~      ~override/spwi#5a1.spl~
+SAY NAME1 @190509
+SAY UNIDENTIFIED_DESC @190510
+
+COPY ~FairyLandSor/spells/spwi#5b1.spl~      ~override/spwi#5b1.spl~
+SAY NAME1 @190511
+SAY UNIDENTIFIED_DESC @190512
+
+COPY ~FairyLandSor/spells/spwi#5b2.spl~      ~override/spwi#5b2.spl~
+
+
+//6环//
+
+COPY ~FairyLandSor/spells/spwi#6sa.spl~      ~override/spwi#6sa.spl~
+SAY NAME1 @190601
+SAY UNIDENTIFIED_DESC @190602
+
+COPY ~FairyLandSor/spells/spwi#6a1.spl~      ~override/spwi#6a1.spl~
+SAY NAME1 @190603
+SAY UNIDENTIFIED_DESC @190604
+
+COPY ~FairyLandSor/spells/spwi#6b1.spl~      ~override/spwi#6b1.spl~
+SAY NAME1 @190605
+SAY UNIDENTIFIED_DESC @190606
+
+COPY ~FairyLandSor/spells/spin#6b2.spl~      ~override/spin#6b2.spl~
+SAY NAME1 @190607
+SAY UNIDENTIFIED_DESC @190607
+
+COPY ~FairyLandSor/spells/spin#6b3.spl~      ~override/spin#6b3.spl~
+SAY NAME1 @190607
+SAY UNIDENTIFIED_DESC @190607
+
+//7环//
+ 
+COPY ~FairyLandSor/spells/spwi#7a1.spl~      ~override/spwi#7a1.spl~
+SAY NAME1 @190701
+SAY UNIDENTIFIED_DESC @190702
+
+COPY ~FairyLandSor/spells/spwi#7b1.spl~      ~override/spwi#7b1.spl~
+SAY NAME1 @190703
+SAY UNIDENTIFIED_DESC @190704
+
+//8环//
+
+COPY ~FairyLandSor/spells/spwi#8a1.spl~      ~override/spwi#8a1.spl~
+SAY NAME1 @190801
+SAY UNIDENTIFIED_DESC @190802
+
+COPY ~FairyLandSor/spells/spwi#8b1.spl~      ~override/spwi#8b1.spl~
+SAY NAME1 @190803
+SAY UNIDENTIFIED_DESC @190804
+
+COPY ~FairyLandSor/spells/spwi#8b2.spl~      ~override/spwi#8b2.spl~
+SAY NAME1 @190803
+SAY UNIDENTIFIED_DESC @190803
+
+COPY ~FairyLandSor/spells/spwi#8b3.spl~      ~override/spwi#8b3.spl~
+SAY NAME1 @190805
+SAY UNIDENTIFIED_DESC @190805
+
+//9环//
+
+COPY ~FairyLandSor/spells/spwi#9sr.spl~      ~override/spwi#9sr.spl~
+SAY NAME1 @190500
+SAY UNIDENTIFIED_DESC @190500
+
+COPY ~FairyLandSor/spells/spwi#9sa.spl~      ~override/spwi#9sa.spl~
+SAY NAME1 @190901
+SAY UNIDENTIFIED_DESC @190902
+
+COPY ~FairyLandSor/spells/spwi#9sb.spl~      ~override/spwi#9sb.spl~
+SAY NAME1 @190903
+SAY UNIDENTIFIED_DESC @190904
+
+COPY ~FairyLandSor/spells/spwi#9sc.spl~      ~override/spwi#9sc.spl~
+SAY NAME1 @190905
+SAY UNIDENTIFIED_DESC @190906
+
+COPY ~FairyLandSor/spells/spwi#9sd.spl~      ~override/spwi#9sd.spl~
+SAY NAME1 @190907
+SAY UNIDENTIFIED_DESC @190908
+
+COPY ~FairyLandSor/spells/spwi#9se.spl~      ~override/spwi#9se.spl~
+SAY NAME1 @190909
+SAY UNIDENTIFIED_DESC @190910
+
+COPY ~FairyLandSor/spells/spwi#9sf.spl~      ~override/spwi#9sf.spl~
+SAY NAME1 @190911
+SAY UNIDENTIFIED_DESC @190912
+
+COPY ~FairyLandSor/spells/spin#9sa.spl~      ~override/spin#9sa.spl~
+SAY NAME1 @190913
+SAY UNIDENTIFIED_DESC @190914
+
+COPY ~FairyLandSor/spells/spwi#9sg.spl~      ~override/spwi#9sg.spl~
+SAY NAME1 @190915
+SAY UNIDENTIFIED_DESC @190916
+
+COPY ~FairyLandSor/spells/spwi#9a0.spl~      ~override/spwi#9a0.spl~
+SAY NAME1 @190917
+SAY UNIDENTIFIED_DESC @190918
+
+COPY ~FairyLandSor/spells/spwi#9a1.spl~      ~override/spwi#9a1.spl~
+SAY NAME1 @190919
+SAY UNIDENTIFIED_DESC @190920
+
+COPY ~FairyLandSor/spells/spwi#9a2.spl~      ~override/spwi#9a2.spl~
+SAY NAME1 @190921
+SAY UNIDENTIFIED_DESC @190922
+
+COPY ~FairyLandSor/spells/spwi#9a3.spl~      ~override/spwi#9a3.spl~
+SAY NAME1 @190923
+SAY UNIDENTIFIED_DESC @190924
+
+COPY ~FairyLandSor/spells/spwi#9b1.spl~      ~override/spwi#9b1.spl~
+SAY NAME1 @190925
+SAY UNIDENTIFIED_DESC @190926
+
+COPY ~FairyLandSor/spells/spwi#9b2.spl~      ~override/spwi#9b2.spl~
+SAY NAME1 @190927
+SAY UNIDENTIFIED_DESC @190928
+
+COPY ~FairyLandSor/spells/spwi#9s1.spl~      ~override/spwi#9s1.spl~
+SAY NAME1 @190929
+SAY UNIDENTIFIED_DESC @190930
+
+//高阶能力//
+
+COPY ~FairyLandSor/spells/flsg1.spl~      ~override/flsg1.spl~
+SAY NAME1 @192901
+SAY UNIDENTIFIED_DESC @192902
+
+COPY ~FairyLandSor/spells/flsg2.spl~      ~override/flsg2.spl~
+SAY NAME1 @192903
+SAY UNIDENTIFIED_DESC @192904
+
+COPY ~FairyLandSor/spells/flsg3.spl~      ~override/flsg3.spl~
+SAY NAME1 @192905
+SAY UNIDENTIFIED_DESC @192906
+
+COPY ~FairyLandSor/spells/flsg4.spl~      ~override/flsg4.spl~
+SAY NAME1 @192907
+SAY UNIDENTIFIED_DESC @192908
+
+COPY ~FairyLandSor/spells/flsg5.spl~      ~override/flsg5.spl~
+SAY NAME1 @192909
+SAY UNIDENTIFIED_DESC @192910
+
+COPY ~FairyLandSor/spells/flsg6.spl~      ~override/flsg6.spl~
+SAY NAME1 @192911
+SAY UNIDENTIFIED_DESC @192912
+
+COPY ~FairyLandSor/spells/flsg7.spl~      ~override/flsg7.spl~
+SAY NAME1 @192913
+SAY UNIDENTIFIED_DESC @192914
+
+COPY ~FairyLandSor/spells/flsg8.spl~      ~override/flsg8.spl~
+SAY NAME1 @192915
+SAY UNIDENTIFIED_DESC @192916
+
+COPY ~FairyLandSor/spells/flsg9.spl~      ~override/flsg9.spl~
+SAY NAME1 @192917
+SAY UNIDENTIFIED_DESC @192918
+
+COPY ~FairyLandSor/spells/flsg10.spl~      ~override/flsg10.spl~
+SAY NAME1 @192919
+SAY UNIDENTIFIED_DESC @192920
+
+
+//物品//
+
+COPY ~FairyLandSor/items/fls#1b0.itm~       ~override/fls#1b0.itm~
+
+COPY ~FairyLandSor/items/fls#1b1.itm~       ~override/fls#1b1.itm~
+
+COPY ~FairyLandSor/items/fls#1b2.itm~       ~override/fls#1b2.itm~
+
+COPY ~FairyLandSor/items/fls#1b3.itm~       ~override/fls#1b3.itm~
+
+COPY ~FairyLandSor/items/fls#1b4.itm~       ~override/fls#1b4.itm~
+
+COPY ~FairyLandSor/items/fls#1b5.itm~       ~override/fls#1b5.itm~
+
+COPY ~FairyLandSor/items/fls#6b2.itm~       ~override/fls#6b2.itm~
+
+COPY ~FairyLandSor/items/fls#6b3.itm~       ~override/fls#6b3.itm~
+
+COPY ~FairyLandSor/items/fls#1su.itm~       ~override/fls#1su.itm~
+
+COPY ~FairyLandSor/items/fls#2su.itm~       ~override/fls#2su.itm~
+
+COPY ~FairyLandSor/items/fls#3su.itm~       ~override/fls#3su.itm~
+
+COPY ~FairyLandSor/items/fls#4su.itm~       ~override/fls#4su.itm~
+
+COPY ~FairyLandSor/items/fls#5su.itm~       ~override/fls#5su.itm~
+
+COPY ~FairyLandSor/items/fls#6su.itm~       ~override/fls#6su.itm~
+
+COPY ~FairyLandSor/items/fls#7su.itm~       ~override/fls#7su.itm~
+
+COPY ~FairyLandSor/items/fls#8su.itm~       ~override/fls#8su.itm~
+
+COPY ~FairyLandSor/items/fls#9su.itm~       ~override/fls#9su.itm~
+
+COPY ~FairyLandSor/items/fls#10su.itm~       ~override/fls#10su.itm~
+
+COPY ~FairyLandSor/2da~ ~override~
+
+COPY ~FairyLandSor/eff~ ~override~
+
+COMPILE ~FairyLandSor/baf/fls#01.baf~
+
+COMPILE ~FairyLandSor/baf/fls#02.baf~
+
+COPY ~override/KITLIST.2da~        ~override/KITLIST2.2da~
+COPY ~override/LUABBR.2da~        ~override/LUABBR2.2da~
