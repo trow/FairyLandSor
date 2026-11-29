@@ -1,0 +1,27 @@
+IF
+	!InParty(Myself)
+	!Global("fls_join","LOCALS",1)
+	!Global("fls_fail","LOCALS",1) // 新增：还没有尝试过入队
+THEN
+	RESPONSE #100
+		JoinParty()
+		SetGlobal("fls_fail","LOCALS",1) // 不管成功失败，标记：已经尝试过一次，禁止重试
+END
+
+IF
+	InParty(Myself)
+	!Global("fls_join","LOCALS",1)
+THEN
+	RESPONSE #100
+		SetGlobal("fls_join","LOCALS",1)
+		Dialog(Player1)
+END
+
+IF
+	!InParty(Myself)
+	Global("fls_join","LOCALS",1)
+THEN
+	RESPONSE #100
+		Dialog(Player1)
+		ChangeAIScript("",DEFAULT)
+END

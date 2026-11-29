@@ -1,0 +1,14 @@
+2DA V1.0
+*
+           ABILITY    ICON       STRREF     MIN_LEV    MAX_LEVEL  NUM_ALLOWED PREREQUISITE EXCLUDED_BY ALIGNMENT_RESTRICT 
+1          AP_flsg1   *          *          1          99         1          *          *          *          
+2          AP_flsg2   *          *          1          99         1          AP_flsg1   *          *          
+3          AP_flsg3   *          *          1          99         1          AP_flsg2   *          *          
+4          AP_flsg4   *          *          1          99         1          AP_flsg3   *          *          
+5          AP_flsg5   *          *          1          99         1          AP_flsg4   *          *          
+6          AP_flsg6   *          *          1          99         1          AP_flsg5   *          *          
+7          AP_flsg7   *          *          1          99         1          AP_flsg6   *          *          
+8          AP_flsg8   *          *          1          99         1          AP_flsg7   *          *          
+9          AP_flsg9   *          *          1          99         10         AP_flsg8   *          *          
+10         AP_flsg10  *          *          1          99         1          AP_flsg9   *          *          
+11         *          *          *          *          *          *          *          *          *          

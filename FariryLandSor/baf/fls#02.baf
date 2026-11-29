@@ -1,0 +1,17 @@
+// 触发标记，只运行一次
+IF
+	Global("kick_out_tag","LOCALS",0)
+THEN
+	RESPONSE #100
+		SetGlobal("kick_out_tag","LOCALS",1)
+		ChangeAIScript("",DEFAULT)
+END
+
+// 如果目标在队伍，执行退队
+IF
+	Global("kick_out_tag","LOCALS",1)
+	InParty(Myself)
+THEN
+	RESPONSE #100
+		LeaveParty()
+END
